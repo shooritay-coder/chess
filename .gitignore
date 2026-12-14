@@ -1,0 +1,7 @@
+*.exe
+*.o
+build/
+cmake-build-*/
+.idea/
+.vs/
+ProvidedGUI/

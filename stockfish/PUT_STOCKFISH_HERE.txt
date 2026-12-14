@@ -1,0 +1,4 @@
+Place the Stockfish Windows executable in this folder and name it stockfish.exe
+(download: https://stockfishchess.org/download/).
+It is required only for "Player vs Bot". The client also finds stockfish.exe
+in the folder you start it from, or via the CHESS_STOCKFISH environment variable.
